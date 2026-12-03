@@ -22,26 +22,81 @@
   <header class="page-header" role="banner">
     <h1 class="project-name">Emerson Buczek</h1>
     <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline}}</h2>
-    {% if site.show_downloads %}
-    <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
-    <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>
-    <a href="{{ site.github.tar_url }}" class="btn">Download .tar.gz</a>
-    {% endif %}
-    <a href="/index.html" class="btn">Home</a>
-    <a href="/about.html" class="btn">About</a>
-    <a href="/gallery.html" class="btn">Gallery</a>
-    <a href="/blog.html" class="btn">Blog</a>
+    <a href="/index/" class="btn">Home</a>
+    <!--
+      <a href="/about/" class="btn">About</a>
+      -->
+    <a href="/gallery/" class="btn">Gallery</a>
+    <!--
+      <a href="/blog/" class="btn">Blog</a>
+      -->
+    <a href="/contact/" class="btn">Contact</a>
   </header>
 
   <main id="content" class="main-content" role="main">
+    {% if page.url == "/gallery/" %}
+    <!--
+      <div class="page-header" role="banner">
+      -->
+        <div>
+
+          <a href="/gallery/painting/" class="btn custom-btn" style="font-size: 1.5rem;">
+            <img src="/assets/images/Thumbnail-Painting.JPEG" alt="Paintings Icon" class="icon" width="350px" max-width="30px" max-height="auto"><br>
+            Painting
+          </a>
+          <a href="/gallery/drawing/" class="btn custom-btn" style="font-size: 1.5rem;">
+            <img src="/assets/images/Thumbnail-Drawing.jpg" alt="Drawings Icon" class="icon" width="350px" max-width="30px" max-height="auto"><br>
+            Drawings
+          </a>
+        </div>
+        
+        <div>
+          <a href="/gallery/sculpture/" class="btn custom-btn" style="font-size: 1.5rem;">
+              <img src="/assets/images/Thumbnail-Sculpture.jpg" alt="Sculptures Icon" class="icon" width="350px" max-width="30px" max-height="auto"><br>
+              Sculptures
+            </a>
+          <a href="/gallery/photography/" class="btn custom-btn" style="font-size: 1.5rem;">
+              <img src="/assets/images/Thumbnail-Photography.jpg" alt="Photography Icon" class="icon" width="350px" max-width="30px" max-height="auto"><br>
+              Photography
+            </a>
+        </div>
+    <!--
+    </div>
+      -->
+    {% endif %}
+
+    {% if page.url contains "/gallery/photography/" or page.url contains "/gallery/drawing/" or page.url contains "/gallery/painting/" or page.url contains "/gallery/sculpture/" %}
+      
+    <div style="text-align: center;">
+
+      <a href="/gallery/painting/" class="btn custom-btn" style="font-size: 1.5rem;">
+        <img src="/assets/images/Thumbnail-Painting.JPEG" alt="Paintings Icon" class="icon" width="150px" max-width="30px" max-height="auto"><br>
+        Painting
+      </a>
+      <a href="/gallery/drawing/" class="btn custom-btn" style="font-size: 1.5rem;">
+        <img src="/assets/images/Thumbnail-Drawing.jpg" alt="Drawings Icon" class="icon" width="150px" max-width="30px" max-height="auto"><br>
+        Drawings
+      </a>
+      
+      <a href="/gallery/sculpture/" class="btn custom-btn" style="font-size: 1.5rem;">
+        <img src="/assets/images/Thumbnail-Sculpture.jpg" alt="Sculptures Icon" class="icon" width="150px" max-width="30px" max-height="auto"><br>
+        Sculptures
+      </a>
+      <a href="/gallery/photography/" class="btn custom-btn" style="font-size: 1.5rem;">
+        <img src="/assets/images/Thumbnail-Photography.jpg" alt="Photography Icon" class="icon" width="150px" max-width="30px" max-height="auto"><br>
+        Photography
+      </a>
+    </div>
+      
+    {% endif %}
+
     {{ content }}
 
     <footer class="site-footer">
       <span class="site-footer-credits">
-        <a href="./contact">Contact me</a> <br>
+        <a href="/contact/">Contact me</a> <br>
         © Copyright 2026 Emerson Buczek.<br>
-        Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and
-        hosted on <a href="{{ site.github.repository_url }}">GitHub</a>
+        I programmed this site myself! Learn more about <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and my <a href="{{ site.github.repository_url }}">GitHub</a> repository.
       </scan>
     </footer>
   </main>
