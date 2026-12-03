@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-permalink: /index/
+permalink: /
 ---
 
 <img src="/assets/images/Emerson.jpg" style="float: right" width="250px" max-width="30px" max-height="auto" align="right">
